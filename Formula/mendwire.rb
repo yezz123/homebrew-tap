@@ -1,30 +1,30 @@
 # Written by scripts/packages.sh in https://github.com/yezz123/mendwire for each
 # release. Changes made here get lost.
 class Mendwire < Formula
-  desc "Finds vulnerable dependencies and proposes tested fixes"
+  desc "Finds vulnerabilities, leaked secrets and unsafe workflows in projects"
   homepage "https://github.com/yezz123/mendwire"
-  version "0.2.0"
+  version "0.3.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.2.0/mendwire_0.2.0_darwin_arm64.tar.gz"
-      sha256 "9accf236fe45b1271267179449d32968022588c9771d0c3777f005675246bfd6"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.3.0/mendwire_0.3.0_darwin_arm64.tar.gz"
+      sha256 "4c02966e4511a3e3a1b799a8b9f2c15c1546014c15d1310f2fbc47ae5f5648a5"
     end
     on_intel do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.2.0/mendwire_0.2.0_darwin_amd64.tar.gz"
-      sha256 "5fe0126b3d08aa46fa8a0dbafb880ad1cc79d6d31b2032c30a566945e934b01a"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.3.0/mendwire_0.3.0_darwin_amd64.tar.gz"
+      sha256 "28871177c9e29d6cd3d3fa95f1a4d98d047725181cac8c7aaebeec10c138afc0"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.2.0/mendwire_0.2.0_linux_arm64.tar.gz"
-      sha256 "909459e38f5a16bd7dc6bf6b2eecb962cf0ae2820157e1d2b66f3814f4a79587"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.3.0/mendwire_0.3.0_linux_arm64.tar.gz"
+      sha256 "a7d52f9d1ddaf4405c6045ce1f92f324d2066a807aa67c0c612c7f42bc009642"
     end
     on_intel do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.2.0/mendwire_0.2.0_linux_amd64.tar.gz"
-      sha256 "3a57790b257c80d88fcc4d26d32436623bcdbb70165774851339c0ff652a270f"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.3.0/mendwire_0.3.0_linux_amd64.tar.gz"
+      sha256 "d1350bbbc80770703bc355e3a20481a88f31329bdff03369ca7a3f33a4bb3309"
     end
   end
 

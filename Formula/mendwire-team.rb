@@ -3,32 +3,34 @@
 class MendwireTeam < Formula
   desc "Lets several AI agents work on one job of Mendwire"
   homepage "https://github.com/yezz123/mendwire"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
-  # Both only understand each other when they are from the same release. With this,
-  # an upgrade of mendwire also upgrades mendwire-team.
+  # For those who installed it before mendwire brought it along.
+  deprecate! date: "2026-12-27", because: "comes with mendwire now", replacement_formula: "yezz123/tap/mendwire"
+
+  # With this, an upgrade of mendwire also upgrades mendwire-team.
   depends_on "yezz123/tap/mendwire"
 
   on_macos do
     on_arm do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.4.0/mendwire-team_0.4.0_darwin_arm64.tar.gz"
-      sha256 "2de6aaa53478fc8a5c0d0a5aa0cf74b9290cc5adafb34af9f0cdfaea4c8faec4"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.5.0/mendwire-team_0.5.0_darwin_arm64.tar.xz"
+      sha256 "aa145bc6174de1bb864baa6d7a446bcace13a3f720a1e89b68ffd320bf82fadd"
     end
     on_intel do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.4.0/mendwire-team_0.4.0_darwin_amd64.tar.gz"
-      sha256 "e0f5bd6622a5fe6d73ef38109746dfbb394eae1f6bd547cc29fe09cb5c7411d2"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.5.0/mendwire-team_0.5.0_darwin_amd64.tar.xz"
+      sha256 "db37fb8eaec363f2ab920288fc17b0cd23c7154ee2be6580484603588353d7ca"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.4.0/mendwire-team_0.4.0_linux_arm64.tar.gz"
-      sha256 "9eeefacecef75729c52385cf8afa07442a161e172b0cde856e0118c8e856054f"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.5.0/mendwire-team_0.5.0_linux_arm64.tar.xz"
+      sha256 "7036356cc64c7da581b2fbcd215fb91d9623e0565a2222096a81cef554fc4f8f"
     end
     on_intel do
-      url "https://github.com/yezz123/mendwire/releases/download/v0.4.0/mendwire-team_0.4.0_linux_amd64.tar.gz"
-      sha256 "44130c56d4e99fdcadf0d3ec5651bf1418a3b4a2910d2081734b7b9e34c474ff"
+      url "https://github.com/yezz123/mendwire/releases/download/v0.5.0/mendwire-team_0.5.0_linux_amd64.tar.xz"
+      sha256 "8743ff1e5f2834c7bbd9a2e2480ff2c0758a246c7ec61524a7ad758196fe7c0f"
     end
   end
 
